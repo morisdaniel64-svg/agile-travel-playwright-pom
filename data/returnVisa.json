@@ -1,0 +1,28 @@
+{
+  "url": "https://travel.agileway.net/login",
+  "login": {
+    "username": "agileway",
+    "password": "test$W1se"
+  },
+  "flight": {
+    "tripType": "return",
+    "from": "New York",
+    "to": "Sydney",
+    "departDay": "02",
+    "departMonth": "022027",
+    "returnDay": "03",
+    "returnMonth": "032027",
+    "flightNumber": "QF821"
+  },
+  "passenger": {
+    "firstName": "moris ",
+    "lastName": "ubeda"
+  },
+  "payment": {
+    "cardType": "visa",
+    "cardHolder": "moris ubeda",
+    "cardNumber": "15555558545",
+    "expiryMonth": "03",
+    "expiryYear": "2027"
+  }
+}
